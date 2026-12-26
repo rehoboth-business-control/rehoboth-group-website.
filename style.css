@@ -485,3 +485,72 @@ footer p:last-child {
   .info-grid article, .news-panel { padding: 23px; }
   .section-lead { font-size: 15px; }
 }
+
+/* CEO profile and official contact details */
+.leadership { background: #f4f5f8; }
+.leader-profile {
+  max-width: 980px;
+  margin: 38px auto 0;
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 35px;
+  align-items: center;
+  background: #fff;
+  padding: 38px;
+  border: 1px solid #e7e9ef;
+  border-top: 3px solid var(--gold);
+  box-shadow: 0 10px 32px rgba(16,27,53,.07);
+}
+.leader-monogram {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--navy);
+  color: var(--gold);
+  border: 3px solid var(--gold);
+  font: bold 48px Georgia, serif;
+  letter-spacing: 3px;
+  margin: auto;
+}
+.leader-role {
+  color: #a77d2f;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+.leader-copy h3 {
+  color: var(--navy);
+  font: bold 32px Georgia, serif;
+  margin-bottom: 16px;
+}
+.leader-copy p:not(.leader-role) { color: #59657a; margin-top: 12px; }
+.contact-details {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 32px;
+}
+.contact-details a {
+  min-width: min(100%, 280px);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 18px 22px;
+  background: #fff;
+  border: 1px solid #e4e7ed;
+  border-bottom: 3px solid var(--gold);
+  color: var(--navy);
+}
+.contact-details a span { color: #6b7485; font-size: 12px; }
+.contact-details a strong { overflow-wrap: anywhere; }
+@media (max-width: 700px) {
+  .leader-profile { grid-template-columns: 1fr; padding: 25px 20px; gap: 22px; text-align: center; }
+  .leader-monogram { width: 135px; height: 135px; font-size: 40px; }
+  .leader-copy h3 { font-size: 27px; }
+  .contact-details { flex-direction: column; }
+  .contact-details a { min-width: 0; }
+}
