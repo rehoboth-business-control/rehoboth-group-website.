@@ -554,3 +554,33 @@ footer p:last-child {
   .contact-details { flex-direction: column; }
   .contact-details a { min-width: 0; }
 }
+
+.leader-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 22px;
+}
+.leader-facts div {
+  padding: 14px 16px;
+  background: #f5f6f8;
+  border-left: 2px solid var(--gold);
+}
+.leader-facts span {
+  display: block;
+  color: #9a762f;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+.leader-facts strong {
+  display: block;
+  color: var(--navy);
+  font-size: 13px;
+  line-height: 1.5;
+}
+@media (max-width: 700px) {
+  .leader-facts { grid-template-columns: 1fr; }
+}
